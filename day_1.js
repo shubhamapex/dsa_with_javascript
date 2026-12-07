@@ -36,10 +36,10 @@ console.log(5+5);
 // Math.abs(x)
 // console.log(Math.abs(-6));
 // console.log(Math.abs(6));
-// Math.sin()
-console.log(Math.sin())
-// Math.cos()
-
+// Math.sin() -- returns the sine (a value between -1 and 1) of the angle x (given in radians).
+// console.log(Math.sin(90 * Math.PI / 180));
+// Math.cos() --  returns the cosine (a value between -1 and 1) of the angle x (given in radians).
+// console.log(Math.cos(0 * Math.PI / 180));
 // Math.min()
 
 // Math.max()
@@ -50,4 +50,6 @@ console.log(Math.sin())
 // Math.log2(x)
 
 // Math.log10(x)
+
+
 
