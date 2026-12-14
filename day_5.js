@@ -53,10 +53,16 @@ console.log(amount - (dis*amount)/100);
 let unit = prompt(Number());
 let payAmount = 0;
 
-if (unit>0 && unit<=100) payAmount=4.2;
-else if (unit>=101 && unit<=200) payAmount=6;
-else if (unit>=201 && unit<=400) payAmount=8;
-else if (unit>400) payAmount=13;
-else console.log("Invaid unit");
+if (unit>0 && unit<=100){
+     payAmount=unit*4.2;
+}else if (unit>=101 && unit<=200) {
+    payAmount=(100*4.2) + (unit-100)*6;
+}else if (unit>=201 && unit<=400) {
+    payAmount=(100*4.2) + (100*6) + (unit-200)*8;
+}else if (unit>400){
+    payAmount=(100*4.2) +(100*6) + (200*8) + (unit-400)*13;
+}else {
+    console.log("Invaid unit");
+}
 
-console.log(unit*payAmount);
+console.log(payAmount);
