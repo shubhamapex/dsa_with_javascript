@@ -1,0 +1,16 @@
+// WHILE LOOP
+
+// 1. SUM OF DIGIT
+
+
+
+// 2. REVERSE OF A NUMBER
+
+
+
+// 3. STRONG NUMBER
+
+
+
+
+// 4. AUTOMORPHIC NUMBER
