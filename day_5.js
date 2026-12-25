@@ -69,7 +69,6 @@
 
 // console.log(payAmount);
 
-
 // approach - 2
 
 let unit = prompt(Number());
